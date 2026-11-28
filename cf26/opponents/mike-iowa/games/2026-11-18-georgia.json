@@ -1,0 +1,1822 @@
+{
+ "video": {
+  "id": "2026-11-18-georgia",
+  "file": "EA SPORTS\u2122 College Football 26 2026-11-18 20-58-44.mp4",
+  "date": "2026-11-18",
+  "user_team": "Georgia",
+  "scout_team": "Iowa",
+  "scout_side": 1,
+  "user_playbook": "3-3-5 Tite"
+ },
+ "snaps": [
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 57,
+   "timestamp": "0:57",
+   "qtr": "1ST",
+   "clock": 300,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 6
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 81,
+   "timestamp": "1:21",
+   "qtr": "1ST",
+   "clock": 295,
+   "down": 2,
+   "dist": 4,
+   "ytg": 69,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 11
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 99,
+   "timestamp": "1:39",
+   "qtr": "1ST",
+   "clock": 280,
+   "down": 1,
+   "dist": 10,
+   "ytg": 58,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "loss",
+   "yards": -11
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 117,
+   "timestamp": "1:57",
+   "qtr": "1ST",
+   "clock": 265,
+   "down": 2,
+   "dist": 21,
+   "ytg": 69,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 18
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 134,
+   "timestamp": "2:14",
+   "qtr": "1ST",
+   "clock": 252,
+   "down": 3,
+   "dist": 2,
+   "ytg": 51,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 10
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 151,
+   "timestamp": "2:31",
+   "qtr": "1ST",
+   "clock": 236,
+   "down": 1,
+   "dist": 10,
+   "ytg": 41,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 165,
+   "timestamp": "2:45",
+   "qtr": "1ST",
+   "clock": 223,
+   "down": 2,
+   "dist": 8,
+   "ytg": 39,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 22,
+   "off_play": "PA SLOT UNDER",
+   "def_play": "1 FS FIRE",
+   "play_source": "panel",
+   "panel_timestamp": "3:10"
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 182,
+   "timestamp": "3:02",
+   "qtr": "1ST",
+   "clock": 209,
+   "down": 1,
+   "dist": 10,
+   "ytg": 17,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "loss",
+   "yards": -14
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 207,
+   "timestamp": "3:27",
+   "qtr": "1ST",
+   "clock": 194,
+   "down": 2,
+   "dist": 24,
+   "ytg": 31,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 17
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 235,
+   "timestamp": "3:55",
+   "qtr": "1ST",
+   "clock": 171,
+   "down": 3,
+   "dist": 7,
+   "ytg": 14,
+   "score": [
+    0,
+    0
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "touchdown",
+   "yards": 14
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 320,
+   "timestamp": "5:20",
+   "qtr": "1ST",
+   "clock": 119,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_formation": "singleback - Bunch X Nast",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "GOALLINE: MLB GAPA"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 341,
+   "timestamp": "5:41",
+   "qtr": "1ST",
+   "clock": 116,
+   "down": 2,
+   "dist": 9,
+   "ytg": 74,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_formation": "1Fotm - Pro",
+   "off_personnel": "2RB 1TE 2WR",
+   "def_candidates": [
+    "RS: INSIDE"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 21
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 366,
+   "timestamp": "6:06",
+   "qtr": "1ST",
+   "clock": 96,
+   "down": 1,
+   "dist": 10,
+   "ytg": 53,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "ME 2-3 0D: OVER 2 HARD FLA"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 7
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 385,
+   "timestamp": "6:25",
+   "qtr": "1ST",
+   "clock": 80,
+   "down": 2,
+   "dist": 3,
+   "ytg": 46,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "GOAL LINE 53: GAPS ALL"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 5
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 474,
+   "timestamp": "7:54",
+   "qtr": "1ST",
+   "clock": 28,
+   "down": 1,
+   "dist": 10,
+   "ytg": 41,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Doubles",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "CKEL 3:3 D8L MUG: COVER 1 HOLE",
+    "KEL 33 DBL MUO: AID BLITZ C",
+    "NICKEL 3-3 DBL MUG: COVER 3 SKY"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 494,
+   "timestamp": "8:14",
+   "qtr": "1ST",
+   "clock": 15,
+   "down": 2,
+   "dist": 7,
+   "ytg": 38,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Split Pro Near",
+   "off_personnel": "2RB 1TE 2WR",
+   "def_candidates": [
+    "LS: SHOW 3"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 512,
+   "timestamp": "8:32",
+   "qtr": "1ST",
+   "clock": 0,
+   "down": 3,
+   "dist": 5,
+   "ytg": 35,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "3-5 MINT: NICKEL 2 TRAP",
+    "3-5 MINI: 1 DOUBLE WR1"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 10
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 546,
+   "timestamp": "9:06",
+   "qtr": "2ND",
+   "clock": 296,
+   "down": 1,
+   "dist": 10,
+   "ytg": 25,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Ylrip",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "RUSH: TAMPA 2",
+    "DIME RUSH: DB BLITZ"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 7
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 569,
+   "timestamp": "9:29",
+   "qtr": "2ND",
+   "clock": 282,
+   "down": 2,
+   "dist": 2,
+   "ytg": 18,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_formation": "singleback - Yirip",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "SHOW 2: SHOW 3"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 13
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 591,
+   "timestamp": "9:51",
+   "qtr": "2ND",
+   "clock": 264,
+   "down": 1,
+   "dist": "G",
+   "ytg": 5,
+   "score": [
+    7,
+    0
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Wing Slot Ollset",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "4 TITE: COVER 4 QUARTERS",
+    "IME 23 0D: OVER 2 HARD FLA'"
+   ],
+   "offense": "Iowa",
+   "result": "touchdown",
+   "yards": 5
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 658,
+   "timestamp": "10:58",
+   "qtr": "2ND",
+   "clock": 243,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    7,
+    7
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 22
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 684,
+   "timestamp": "11:24",
+   "qtr": "2ND",
+   "clock": 237,
+   "down": 1,
+   "dist": 10,
+   "ytg": 53,
+   "score": [
+    7,
+    7
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 15
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 708,
+   "timestamp": "11:48",
+   "qtr": "2ND",
+   "clock": 223,
+   "down": 1,
+   "dist": 10,
+   "ytg": 38,
+   "score": [
+    7,
+    7
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 723,
+   "timestamp": "12:03",
+   "qtr": "2ND",
+   "clock": 209,
+   "down": 2,
+   "dist": 6,
+   "ytg": 35,
+   "score": [
+    7,
+    7
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "touchdown",
+   "yards": 35
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 775,
+   "timestamp": "12:55",
+   "qtr": "2ND",
+   "clock": 192,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Doubles",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "IME 2-3 0DD: COVER 2 HARD FLAT"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 5
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 796,
+   "timestamp": "13:16",
+   "qtr": "2ND",
+   "clock": 187,
+   "down": 2,
+   "dist": 5,
+   "ytg": 70,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "OFF",
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 15
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 813,
+   "timestamp": "13:33",
+   "qtr": "2ND",
+   "clock": 171,
+   "down": 1,
+   "dist": 10,
+   "ytg": 55,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "HME 2:3 0D0: COVER 3 HARD FLAT",
+    "ME 2-3 ODD: COVER 6",
+    "DIME 23 0DD: COVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "loss",
+   "yards": -1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 840,
+   "timestamp": "14:00",
+   "qtr": "2ND",
+   "clock": 149,
+   "down": 2,
+   "dist": 10,
+   "ytg": 56,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - YOflTrio Wk",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "79: 67"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 18
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 873,
+   "timestamp": "14:33",
+   "qtr": "2ND",
+   "clock": 125,
+   "down": 1,
+   "dist": 10,
+   "ytg": 38,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "GOAL LIN!: GAPS ALL",
+    "SOALLINE: MLB GAP A"
+   ],
+   "offense": "Iowa",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 904,
+   "timestamp": "15:04",
+   "qtr": "2ND",
+   "clock": 117,
+   "down": 2,
+   "dist": 10,
+   "ytg": 38,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Wing HB Wk Close",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "4 TITE: COVER 4 QUARTERS",
+    "DIME 23: COVER2 HARD FLAT"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 928,
+   "timestamp": "15:28",
+   "qtr": "2ND",
+   "clock": 112,
+   "down": 3,
+   "dist": 6,
+   "ytg": 34,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "off_formation": "leback - Doubles",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "RS: INSIDE"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 12
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 958,
+   "timestamp": "15:58",
+   "qtr": "2ND",
+   "clock": 87,
+   "down": 1,
+   "dist": 10,
+   "ytg": 22,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "ME 2:3 00: OVER 2 HARD FLA"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 987,
+   "timestamp": "16:27",
+   "qtr": "2ND",
+   "clock": 83,
+   "down": 2,
+   "dist": 8,
+   "ytg": 20,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "off_formation": "bingleback - Bunch X Nast",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "IME 23 000: COVER 2 HARD FLAT"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1008,
+   "timestamp": "16:48",
+   "qtr": "2ND",
+   "clock": 79,
+   "down": 3,
+   "dist": 4,
+   "ytg": 16,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "off_formation": "Form - Pro",
+   "off_personnel": "2RB 1TE 2WR",
+   "def_candidates": [
+    "E 2:3.00: OVER 3 HARD FLA1",
+    "ME 23 ODD: COVER 6",
+    "DIME 2-3 0DD: COVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 14
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1031,
+   "timestamp": "17:11",
+   "qtr": "2ND",
+   "clock": 75,
+   "down": 1,
+   "dist": "G",
+   "ytg": 2,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "TE 2:3 00: OVER 3 HARD FLA1",
+    "ME 23 ODD: COVER 6",
+    "IME 23 0D0: :OVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1058,
+   "timestamp": "17:38",
+   "qtr": "2ND",
+   "clock": 69,
+   "down": 2,
+   "dist": "G",
+   "ytg": 1,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "IME 2-3 000: COVER 2 HARD FLAT"
+   ],
+   "offense": "Iowa",
+   "result": "loss",
+   "yards": -1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1099,
+   "timestamp": "18:19",
+   "qtr": "2ND",
+   "clock": 32,
+   "down": 3,
+   "dist": "G",
+   "ytg": 2,
+   "score": [
+    14,
+    7
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "GOAL LINE: GAPS ALL"
+   ],
+   "offense": "Iowa",
+   "result": "touchdown",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1176,
+   "timestamp": "19:36",
+   "qtr": "2ND",
+   "clock": 11,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "loss",
+   "yards": -10
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1198,
+   "timestamp": "19:58",
+   "qtr": "2ND",
+   "clock": 8,
+   "down": 2,
+   "dist": 20,
+   "ytg": 85,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "def_candidates": [
+    "JUAL LINE: MLB GAP A"
+   ],
+   "offense": "Georgia",
+   "result": "end_of_half"
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1258,
+   "timestamp": "20:58",
+   "qtr": "3RD",
+   "clock": 296,
+   "down": 1,
+   "dist": 10,
+   "ytg": 89,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Wing Slot Ollset",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "JUAL LINE: MIB GAP A"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1272,
+   "timestamp": "21:12",
+   "qtr": "3RD",
+   "clock": 291,
+   "down": 2,
+   "dist": 8,
+   "ytg": 88,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Doubles YOIl",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "HME 2:3 0D0: COVER 3 HARD FLAT",
+    "IME 2-3 ODD: COVER 6",
+    "DIME 23 00D: COVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 5
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1293,
+   "timestamp": "21:33",
+   "qtr": "3RD",
+   "clock": 273,
+   "down": 3,
+   "dist": 4,
+   "ytg": 83,
+   "score": [
+    14,
+    14
+   ],
+   "screen": null,
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 10
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1315,
+   "timestamp": "21:55",
+   "qtr": "3RD",
+   "clock": 252,
+   "down": 1,
+   "dist": 10,
+   "ytg": 73,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Iowa",
+   "result": "loss",
+   "yards": -4
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1335,
+   "timestamp": "22:15",
+   "qtr": "3RD",
+   "clock": 237,
+   "down": 2,
+   "dist": 14,
+   "ytg": 77,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Doubles",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "SELECT DEFENDER: N.FREEMAN"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 20
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1362,
+   "timestamp": "22:42",
+   "qtr": "3RD",
+   "clock": 219,
+   "down": 1,
+   "dist": 10,
+   "ytg": 57,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "GOALLINE: MLB GAP A"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1381,
+   "timestamp": "23:01",
+   "qtr": "3RD",
+   "clock": 203,
+   "down": 2,
+   "dist": 6,
+   "ytg": 53,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "\u0414E 23 \u041eD0: COVER 2 MAN",
+    "ME 2-3 ODD: COVER 4 PALMS",
+    "IME 23 000: COVER 4 QUARTERS"
+   ],
+   "offense": "Iowa",
+   "result": "loss",
+   "yards": -1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1406,
+   "timestamp": "23:26",
+   "qtr": "3RD",
+   "clock": 181,
+   "down": 3,
+   "dist": 7,
+   "ytg": 54,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "DEF",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "CURL: OB SPY"
+   ],
+   "offense": "Iowa",
+   "result": "turnover?"
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1443,
+   "timestamp": "24:03",
+   "qtr": "3RD",
+   "clock": 156,
+   "down": 1,
+   "dist": 10,
+   "ytg": 62,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1470,
+   "timestamp": "24:30",
+   "qtr": "3RD",
+   "clock": 151,
+   "down": 2,
+   "dist": 8,
+   "ytg": 60,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 6
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1495,
+   "timestamp": "24:55",
+   "qtr": "3RD",
+   "clock": 130,
+   "down": 3,
+   "dist": 3,
+   "ytg": 54,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 8
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1515,
+   "timestamp": "25:15",
+   "qtr": "3RD",
+   "clock": 116,
+   "down": 1,
+   "dist": 10,
+   "ytg": 46,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1534,
+   "timestamp": "25:34",
+   "qtr": "3RD",
+   "clock": 104,
+   "down": 2,
+   "dist": 10,
+   "ytg": 46,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 19
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1550,
+   "timestamp": "25:50",
+   "qtr": "3RD",
+   "clock": 92,
+   "down": 1,
+   "dist": 10,
+   "ytg": 27,
+   "score": [
+    14,
+    14
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "touchdown",
+   "yards": 27
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1629,
+   "timestamp": "27:09",
+   "qtr": "3RD",
+   "clock": 75,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    22,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Wing HB Wk Close",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "SELECT DEFENDER: N. FREEMAN"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 37
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1653,
+   "timestamp": "27:33",
+   "qtr": "3RD",
+   "clock": 68,
+   "down": 1,
+   "dist": 10,
+   "ytg": 38,
+   "score": [
+    22,
+    14
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "4 TITE: COVER 4 QUARTERS",
+    "ME 23 00: OVER 2 HARD FLA"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 11
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1675,
+   "timestamp": "27:55",
+   "qtr": "3RD",
+   "clock": 54,
+   "down": 1,
+   "dist": 10,
+   "ytg": 27,
+   "score": [
+    22,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Split Pro Near",
+   "off_personnel": "2RB 1TE 2WR",
+   "def_candidates": [
+    "ME 23 ODD: COVER 4 PALMS",
+    "IME 23 000: COVER 4 QUARTERS"
+   ],
+   "offense": "Iowa",
+   "result": "loss",
+   "yards": -1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1696,
+   "timestamp": "28:16",
+   "qtr": "3RD",
+   "clock": 40,
+   "down": 2,
+   "dist": 10,
+   "ytg": 28,
+   "score": [
+    22,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Ylrip",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "SOALLINE: MLB GAP A"
+   ],
+   "offense": "Iowa",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1719,
+   "timestamp": "28:39",
+   "qtr": "3RD",
+   "clock": 24,
+   "down": 3,
+   "dist": 10,
+   "ytg": 28,
+   "score": [
+    22,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "l Form - Pro",
+   "off_personnel": "2RB 1TE 2WR",
+   "def_candidates": [
+    "IME 23 0D: OVER 2 HARD FLA\""
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 23
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1740,
+   "timestamp": "29:00",
+   "qtr": "3RD",
+   "clock": 17,
+   "down": 1,
+   "dist": "G",
+   "ytg": 5,
+   "score": [
+    22,
+    14
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Doubles Y - Flex Oflset",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "IME 2:3 0D0: COVER 2 MAN",
+    "ME 2-3: COVER 4 PALMS",
+    "ME 23 0D: OVER 4 QUARTER"
+   ],
+   "offense": "Iowa",
+   "result": "touchdown",
+   "yards": 5
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1806,
+   "timestamp": "30:06",
+   "qtr": "3RD",
+   "clock": 4,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 6
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1836,
+   "timestamp": "30:36",
+   "qtr": "4TH",
+   "clock": 300,
+   "down": 2,
+   "dist": 4,
+   "ytg": 69,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1851,
+   "timestamp": "30:51",
+   "qtr": "4TH",
+   "clock": 297,
+   "down": 3,
+   "dist": 2,
+   "ytg": 67,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 7
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1868,
+   "timestamp": "31:08",
+   "qtr": "4TH",
+   "clock": 281,
+   "down": 1,
+   "dist": 10,
+   "ytg": 60,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1882,
+   "timestamp": "31:22",
+   "qtr": "4TH",
+   "clock": 269,
+   "down": 2,
+   "dist": 10,
+   "ytg": 60,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 35
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1931,
+   "timestamp": "32:11",
+   "qtr": "4TH",
+   "clock": 245,
+   "down": 1,
+   "dist": 10,
+   "ytg": 25,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1948,
+   "timestamp": "32:28",
+   "qtr": "4TH",
+   "clock": 229,
+   "down": 2,
+   "dist": 8,
+   "ytg": 23,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1973,
+   "timestamp": "32:53",
+   "qtr": "4TH",
+   "clock": 206,
+   "down": 3,
+   "dist": 8,
+   "ytg": 23,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 10
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 1993,
+   "timestamp": "33:13",
+   "qtr": "4TH",
+   "clock": 201,
+   "down": 1,
+   "dist": 10,
+   "ytg": 13,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2009,
+   "timestamp": "33:29",
+   "qtr": "4TH",
+   "clock": 186,
+   "down": 2,
+   "dist": 8,
+   "ytg": 11,
+   "score": [
+    22,
+    22
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "touchdown",
+   "yards": 11
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2108,
+   "timestamp": "35:08",
+   "qtr": "4TH",
+   "clock": 165,
+   "down": 1,
+   "dist": 10,
+   "ytg": 85,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Wing Slot Ollset",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "DIME 23 0DD: COVER 2 HARD FLAT"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2128,
+   "timestamp": "35:28",
+   "qtr": "4TH",
+   "clock": 161,
+   "down": 2,
+   "dist": 9,
+   "ytg": 84,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Doubles YOI",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "4 TITE: COVER 4 QUARTERS",
+    "DIME 23 0DD: COVER 2 HARD FLAT"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2149,
+   "timestamp": "35:49",
+   "qtr": "4TH",
+   "clock": 142,
+   "down": 3,
+   "dist": 5,
+   "ytg": 80,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Ylrip",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "\u0414E 23 0D0: OVER 3 HARD FLAT",
+    "ME 2-3 ODD: COVER 6",
+    "IME 23 0D0: OVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 12,
+   "off_play": "SLUGGO SEAM",
+   "def_play": "COVER 4 DROP CATCHES",
+   "play_source": "panel",
+   "panel_timestamp": "36:15"
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2172,
+   "timestamp": "36:12",
+   "qtr": "4TH",
+   "clock": 124,
+   "down": 1,
+   "dist": 10,
+   "ytg": 68,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "GOALLINE: MIB GAP A"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 13
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2201,
+   "timestamp": "36:41",
+   "qtr": "4TH",
+   "clock": 114,
+   "down": 1,
+   "dist": 10,
+   "ytg": 55,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "ME 2:3 0D0: COVER 3 HARD FLAT",
+    "ME 2-3 ODD: COVER 6",
+    "IME 23 0D0: OVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2222,
+   "timestamp": "37:02",
+   "qtr": "4TH",
+   "clock": 110,
+   "down": 2,
+   "dist": 6,
+   "ytg": 52,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "l Form - Pro",
+   "off_personnel": "2RB 1TE 2WR",
+   "def_candidates": [
+    "QUISIDE: QURRTER"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 12
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2251,
+   "timestamp": "37:31",
+   "qtr": "4TH",
+   "clock": 94,
+   "down": 1,
+   "dist": 10,
+   "ytg": 40,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Doubles YOHf Wk",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "ME 23 ODD: COVER 6",
+    "IME 2:3 000: COVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "loss",
+   "yards": -1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2264,
+   "timestamp": "37:44",
+   "qtr": "4TH",
+   "clock": 86,
+   "down": 2,
+   "dist": 10,
+   "ytg": 41,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "ME 23 0D: OVER 2 HARD FLA"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 11
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2283,
+   "timestamp": "38:03",
+   "qtr": "4TH",
+   "clock": 83,
+   "down": 1,
+   "dist": 10,
+   "ytg": 30,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Gun - Wing HB Wk Close",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "\u0414\u0415 23 \u041e00: COVER 3 LOCK",
+    "ME RUSH: COVER 4 PALMS",
+    "DIME RUSH: COVER 6"
+   ],
+   "offense": "Iowa",
+   "result": "loss",
+   "yards": -2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2306,
+   "timestamp": "38:26",
+   "qtr": "4TH",
+   "clock": 74,
+   "down": 2,
+   "dist": 13,
+   "ytg": 32,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Doubles",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "IME 2-3 0D0: COVER 3 HARD FLAT",
+    "ME 23 ODD: COVER 6",
+    "IME 23 0D0: COVER 4 DROP"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 8
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2327,
+   "timestamp": "38:47",
+   "qtr": "4TH",
+   "clock": 58,
+   "down": 3,
+   "dist": 5,
+   "ytg": 24,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "SOALLINE: MLB GAP A"
+   ],
+   "offense": "Iowa",
+   "result": "first_down",
+   "yards": 14
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2351,
+   "timestamp": "39:11",
+   "qtr": "4TH",
+   "clock": 42,
+   "down": 1,
+   "dist": 10,
+   "ytg": 10,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Bunch X Nasty",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "GOALLINE: MLB GAP A"
+   ],
+   "offense": "Iowa",
+   "result": "gain",
+   "yards": 1
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2377,
+   "timestamp": "39:37",
+   "qtr": "4TH",
+   "clock": 38,
+   "down": 2,
+   "dist": 9,
+   "ytg": 9,
+   "score": [
+    30,
+    22
+   ],
+   "screen": "DEF",
+   "off_formation": "Singleback - Doubles",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "SELECT DEFENDER: \u00ae M. GUION"
+   ],
+   "offense": "Iowa",
+   "result": "touchdown",
+   "yards": 9
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2448,
+   "timestamp": "40:48",
+   "qtr": "4TH",
+   "clock": 23,
+   "down": 1,
+   "dist": 10,
+   "ytg": 37,
+   "score": [
+    30,
+    28
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 5
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2470,
+   "timestamp": "41:10",
+   "qtr": "4TH",
+   "clock": 19,
+   "down": 2,
+   "dist": 5,
+   "ytg": 32,
+   "score": [
+    30,
+    28
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2494,
+   "timestamp": "41:34",
+   "qtr": "4TH",
+   "clock": 15,
+   "down": 3,
+   "dist": 2,
+   "ytg": 30,
+   "score": [
+    30,
+    28
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2525,
+   "timestamp": "42:05",
+   "qtr": "4TH",
+   "clock": 13,
+   "down": 4,
+   "dist": 3,
+   "ytg": 30,
+   "score": [
+    30,
+    28
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 8
+  },
+  {
+   "video_id": "2026-11-18-georgia",
+   "t": 2551,
+   "timestamp": "42:31",
+   "qtr": "4TH",
+   "clock": 8,
+   "down": 1,
+   "dist": 10,
+   "ytg": 22,
+   "score": [
+    30,
+    28
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": null
+  }
+ ]
+}
