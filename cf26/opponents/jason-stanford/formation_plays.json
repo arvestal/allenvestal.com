@@ -38,7 +38,7 @@
   "CROSS H DIVIDE": 1
  },
  "Shotgun - Normal Y Off Close": {
-  "SNAG": 3,
+  "SNAG": 4,
   "RPO ALERT OUT": 2,
   "DOUBLE SLANT": 1,
   "RPO PEEK SPOT": 1,
@@ -46,7 +46,8 @@
  },
  "Shotgun - Spread Dbl Flex": {
   "CROSS H DIVIDE": 1,
-  "HITCH CORNERS": 1
+  "HITCH CORNERS": 1,
+  "DEEP CURL": 1
  },
  "Shotgun - Spread Y Slot Wk": {
   "SNAG": 1
@@ -63,10 +64,15 @@
  "Shotgun - Trips TE": {
   "HB SLIP SCREEN": 1,
   "WR SHORT POST": 1,
-  "SNAG": 1
+  "SNAG": 1,
+  "45 QUICK BASE": 1
  },
  "Shotgun - Trips Y Slot Wk": {
   "TRIPLE SLANT": 1,
-  "CROSSERS": 1
+  "CROSSERS": 1,
+  "TE ATTACK": 1
+ },
+ "Shotgun - Y Off Trips Wk": {
+  "PA Y FLOOD": 1
  }
 }
