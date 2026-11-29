@@ -1,0 +1,1028 @@
+{
+ "video": {
+  "id": "2026-11-28-georgia",
+  "file": "EA SPORTS\u2122 College Football 26 2026-11-28 13-20-41.mp4",
+  "date": "2026-11-28",
+  "user_team": "Georgia",
+  "scout_team": "Stanford",
+  "scout_side": 1,
+  "user_playbook": "3-3-5 Tite"
+ },
+ "snaps": [
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 34,
+   "timestamp": "0:34",
+   "qtr": "2ND",
+   "clock": 27,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "IME 2:3 OD: OVER 2 HARD FLA1",
+    "IME 2-3 ODD: DOUBLE WR2",
+    "IME 2-3 0DD: COVER 3 HARD FLAT"
+   ],
+   "offense": "Stanford",
+   "result": "penalty?",
+   "yards": -5
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 75,
+   "timestamp": "1:15",
+   "qtr": "2ND",
+   "clock": 22,
+   "down": 1,
+   "dist": 15,
+   "ytg": 80,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "DEF",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "VENT3 DEEP: MAN 3 DEEP",
+    "REVENT3 DEEP: PREVENT",
+    "REVENT 3 DEEP: COVER 3"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 20
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 98,
+   "timestamp": "1:38",
+   "qtr": "2ND",
+   "clock": 16,
+   "down": 1,
+   "dist": 10,
+   "ytg": 60,
+   "score": [
+    29,
+    19
+   ],
+   "screen": null,
+   "offense": "Stanford",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 114,
+   "timestamp": "1:54",
+   "qtr": "2ND",
+   "clock": 6,
+   "down": 2,
+   "dist": 10,
+   "ytg": 60,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "DEF",
+   "off_formation": "3 - Irips HB W",
+   "def_candidates": [
+    "RS: INSIDE"
+   ],
+   "offense": "Stanford",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 140,
+   "timestamp": "2:20",
+   "qtr": "2ND",
+   "clock": 0,
+   "down": 3,
+   "dist": 10,
+   "ytg": 60,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "OFF",
+   "offense": "Stanford",
+   "result": "end_of_half"
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 174,
+   "timestamp": "2:54",
+   "qtr": "3RD",
+   "clock": 300,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "GOALLINE: MIB GAP A"
+   ],
+   "offense": "Stanford",
+   "result": "gain",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 196,
+   "timestamp": "3:16",
+   "qtr": "3RD",
+   "clock": 296,
+   "down": 2,
+   "dist": 6,
+   "ytg": 71,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "DIME 23 00D: COVER 2 HARD FLAT"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 12
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 216,
+   "timestamp": "3:36",
+   "qtr": "3RD",
+   "clock": 277,
+   "down": 1,
+   "dist": 10,
+   "ytg": 59,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Itey 4WR",
+   "def_candidates": [
+    "LINEBACK: DEFENSIV"
+   ],
+   "offense": "Stanford",
+   "result": "loss",
+   "yards": -3
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 242,
+   "timestamp": "4:02",
+   "qtr": "3RD",
+   "clock": 259,
+   "down": 2,
+   "dist": 13,
+   "ytg": 62,
+   "score": [
+    29,
+    19
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "GOALLINE: MLB GAP A"
+   ],
+   "offense": "Stanford",
+   "result": "touchdown",
+   "yards": 62
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 327,
+   "timestamp": "5:27",
+   "qtr": "3RD",
+   "clock": 233,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 12
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 349,
+   "timestamp": "5:49",
+   "qtr": "3RD",
+   "clock": 226,
+   "down": 1,
+   "dist": 10,
+   "ytg": 63,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 1
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 367,
+   "timestamp": "6:07",
+   "qtr": "3RD",
+   "clock": 212,
+   "down": 2,
+   "dist": 10,
+   "ytg": 62,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 11
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 391,
+   "timestamp": "6:31",
+   "qtr": "3RD",
+   "clock": 191,
+   "down": 1,
+   "dist": 10,
+   "ytg": 51,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "loss",
+   "yards": -6
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 414,
+   "timestamp": "6:54",
+   "qtr": "3RD",
+   "clock": 180,
+   "down": 2,
+   "dist": 15,
+   "ytg": 57,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 442,
+   "timestamp": "7:22",
+   "qtr": "3RD",
+   "clock": 160,
+   "down": 3,
+   "dist": 15,
+   "ytg": 57,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 20
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 462,
+   "timestamp": "7:42",
+   "qtr": "3RD",
+   "clock": 154,
+   "down": 1,
+   "dist": 10,
+   "ytg": 37,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 482,
+   "timestamp": "8:02",
+   "qtr": "3RD",
+   "clock": 142,
+   "down": 2,
+   "dist": 10,
+   "ytg": 37,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 508,
+   "timestamp": "8:28",
+   "qtr": "3RD",
+   "clock": 139,
+   "down": 3,
+   "dist": 10,
+   "ytg": 37,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 15
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 533,
+   "timestamp": "8:53",
+   "qtr": "3RD",
+   "clock": 133,
+   "down": 1,
+   "dist": 10,
+   "ytg": 22,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 14
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 563,
+   "timestamp": "9:23",
+   "qtr": "3RD",
+   "clock": 115,
+   "down": 1,
+   "dist": "G",
+   "ytg": 8,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 585,
+   "timestamp": "9:45",
+   "qtr": "3RD",
+   "clock": 99,
+   "down": 2,
+   "dist": "G",
+   "ytg": 4,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 604,
+   "timestamp": "10:04",
+   "qtr": "3RD",
+   "clock": 83,
+   "down": 3,
+   "dist": "G",
+   "ytg": 4,
+   "score": [
+    29,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "touchdown",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 684,
+   "timestamp": "11:24",
+   "qtr": "3RD",
+   "clock": 80,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    37,
+    26
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Bunch IE",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "3-5 MINT: NICKEL 2 TRAP",
+    "3-5 MINI: 1 DOUBLE WR1"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 20
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 703,
+   "timestamp": "11:43",
+   "qtr": "3RD",
+   "clock": 75,
+   "down": 1,
+   "dist": 10,
+   "ytg": 55,
+   "score": [
+    37,
+    26
+   ],
+   "screen": null,
+   "offense": "Stanford",
+   "result": "gain",
+   "yards": 7
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 725,
+   "timestamp": "12:05",
+   "qtr": "3RD",
+   "clock": 60,
+   "down": 2,
+   "dist": 3,
+   "ytg": 48,
+   "score": [
+    37,
+    26
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "33-5 MINT: PINCH O BLITZ",
+    "5 MINT: TAMPA 2"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 10
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 746,
+   "timestamp": "12:26",
+   "qtr": "3RD",
+   "clock": 39,
+   "down": 1,
+   "dist": 10,
+   "ytg": 38,
+   "score": [
+    37,
+    26
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - 5WR",
+   "def_candidates": [
+    "HME 2:3 0D0: COVER 3 HARD FLAT",
+    "ME 2-3 ODD: COVER 6",
+    "IME 2:3 00D: COVER 4 DROP"
+   ],
+   "offense": "Stanford",
+   "result": "gain",
+   "yards": 4
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 766,
+   "timestamp": "12:46",
+   "qtr": "3RD",
+   "clock": 24,
+   "down": 2,
+   "dist": 6,
+   "ytg": 34,
+   "score": [
+    37,
+    26
+   ],
+   "screen": "OFF",
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 24
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 795,
+   "timestamp": "13:15",
+   "qtr": "3RD",
+   "clock": 0,
+   "down": 1,
+   "dist": 10,
+   "ytg": 10,
+   "score": [
+    37,
+    26
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Irey 4WR",
+   "off_personnel": "1RB 0TE 4WR",
+   "def_candidates": [
+    "SELECT DEFENDER: X 6.IMATORBHEBHE"
+   ],
+   "offense": "Stanford",
+   "result": "gain",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 828,
+   "timestamp": "13:48",
+   "qtr": "4TH",
+   "clock": 292,
+   "down": 2,
+   "dist": 7,
+   "ytg": 7,
+   "score": [
+    37,
+    26
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Doubles HB Wk",
+   "def_candidates": [
+    "SHOW2 (: SHOW 3"
+   ],
+   "offense": "Stanford",
+   "result": "touchdown",
+   "yards": 7
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 934,
+   "timestamp": "15:34",
+   "qtr": "4TH",
+   "clock": 267,
+   "down": 1,
+   "dist": 10,
+   "ytg": 40,
+   "score": [
+    37,
+    32
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 979,
+   "timestamp": "16:19",
+   "qtr": "4TH",
+   "clock": 263,
+   "down": 2,
+   "dist": 9,
+   "ytg": 38,
+   "score": [
+    37,
+    32
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1014,
+   "timestamp": "16:54",
+   "qtr": "4TH",
+   "clock": 238,
+   "down": 3,
+   "dist": 9,
+   "ytg": 38,
+   "score": [
+    37,
+    32
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "loss",
+   "yards": -7
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1038,
+   "timestamp": "17:18",
+   "qtr": "4TH",
+   "clock": 234,
+   "down": 4,
+   "dist": 15,
+   "ytg": 45,
+   "score": [
+    37,
+    32
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 26
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1063,
+   "timestamp": "17:43",
+   "qtr": "4TH",
+   "clock": 217,
+   "down": 1,
+   "dist": 10,
+   "ytg": 19,
+   "score": [
+    37,
+    32
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 2
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1090,
+   "timestamp": "18:10",
+   "qtr": "4TH",
+   "clock": 201,
+   "down": 2,
+   "dist": 8,
+   "ytg": 17,
+   "score": [
+    37,
+    32
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "first_down",
+   "yards": 14
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1116,
+   "timestamp": "18:36",
+   "qtr": "4TH",
+   "clock": 178,
+   "down": 1,
+   "dist": "G",
+   "ytg": 3,
+   "score": [
+    37,
+    32
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "touchdown",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1204,
+   "timestamp": "20:04",
+   "qtr": "4TH",
+   "clock": 175,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Doubles HB Wk",
+   "def_candidates": [
+    "SELECT DEFENDER: X D. RUBIN"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 14
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1225,
+   "timestamp": "20:25",
+   "qtr": "4TH",
+   "clock": 168,
+   "down": 1,
+   "dist": 10,
+   "ytg": 61,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "SHOW 3: SHOW 2"
+   ],
+   "offense": "Stanford",
+   "result": "gain",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1239,
+   "timestamp": "20:39",
+   "qtr": "4TH",
+   "clock": 155,
+   "down": 2,
+   "dist": 6,
+   "ytg": 58,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "3-4 TITE: RESET PLAY"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 9
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1263,
+   "timestamp": "21:03",
+   "qtr": "4TH",
+   "clock": 141,
+   "down": 1,
+   "dist": 10,
+   "ytg": 49,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "4 TITE: COVER 4 QUARTERS",
+    "DIME 23 0D0: COVER 2 HARD FLAT"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 16
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1283,
+   "timestamp": "21:23",
+   "qtr": "4TH",
+   "clock": 136,
+   "down": 1,
+   "dist": 10,
+   "ytg": 33,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "UINEBACK: DEFENSIV"
+   ],
+   "offense": "Stanford",
+   "result": "loss",
+   "yards": -12
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1331,
+   "timestamp": "22:11",
+   "qtr": "4TH",
+   "clock": 112,
+   "down": 2,
+   "dist": 22,
+   "ytg": 45,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Ace Ollset",
+   "off_personnel": "1RB 2TE 2WR",
+   "def_candidates": [
+    "3-5 MINT: COVER 4 QUARTERS",
+    "3-5 MINT: COVER 6"
+   ],
+   "offense": "Stanford",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1357,
+   "timestamp": "22:37",
+   "qtr": "4TH",
+   "clock": 90,
+   "down": 3,
+   "dist": 22,
+   "ytg": 45,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Bunch IE",
+   "off_personnel": "1RB 1TE 3WR",
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 33,
+   "off_play": "MESH",
+   "def_play": "COVER 4 QUARTERS",
+   "play_source": "panel",
+   "panel_timestamp": "23:36"
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1393,
+   "timestamp": "23:13",
+   "qtr": "4TH",
+   "clock": 83,
+   "down": 1,
+   "dist": 10,
+   "ytg": 12,
+   "score": [
+    43,
+    32
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Bunch IE",
+   "off_personnel": "1RB 1TE 3WR",
+   "def_candidates": [
+    "SHOW2 (: SHOW 3"
+   ],
+   "offense": "Stanford",
+   "result": "touchdown",
+   "yards": 12
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1476,
+   "timestamp": "24:36",
+   "qtr": "4TH",
+   "clock": 72,
+   "down": 1,
+   "dist": 10,
+   "ytg": 37,
+   "score": [
+    43,
+    38
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "gain",
+   "yards": 34
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1527,
+   "timestamp": "25:27",
+   "qtr": "4TH",
+   "clock": 58,
+   "down": 2,
+   "dist": "G",
+   "ytg": 3,
+   "score": [
+    43,
+    38
+   ],
+   "screen": "OFF",
+   "offense": "Georgia",
+   "result": "touchdown",
+   "yards": 3
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1613,
+   "timestamp": "26:53",
+   "qtr": "4TH",
+   "clock": 35,
+   "down": 1,
+   "dist": 10,
+   "ytg": 75,
+   "score": [
+    49,
+    38
+   ],
+   "screen": "DEF",
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 16
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1640,
+   "timestamp": "27:20",
+   "qtr": "4TH",
+   "clock": 30,
+   "down": 1,
+   "dist": 10,
+   "ytg": 59,
+   "score": [
+    49,
+    38
+   ],
+   "screen": "DEF",
+   "def_candidates": [
+    "RS: INSIDE"
+   ],
+   "offense": "Stanford",
+   "result": "first_down",
+   "yards": 12
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1657,
+   "timestamp": "27:37",
+   "qtr": "4TH",
+   "clock": 20,
+   "down": 1,
+   "dist": 10,
+   "ytg": 47,
+   "score": [
+    49,
+    38
+   ],
+   "screen": "OFF",
+   "offense": "Stanford",
+   "result": "no_gain",
+   "yards": 0
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1672,
+   "timestamp": "27:52",
+   "qtr": "4TH",
+   "clock": 11,
+   "down": 2,
+   "dist": 10,
+   "ytg": 47,
+   "score": [
+    49,
+    38
+   ],
+   "screen": "DEF",
+   "off_formation": "Shotgun - Bunch TE",
+   "def_candidates": [
+    "SHOW 3: SHOW 2"
+   ],
+   "offense": "Stanford",
+   "result": "gain",
+   "yards": 7
+  },
+  {
+   "video_id": "2026-11-28-georgia",
+   "t": 1699,
+   "timestamp": "28:19",
+   "qtr": "4TH",
+   "clock": 3,
+   "down": 3,
+   "dist": 3,
+   "ytg": 40,
+   "score": [
+    49,
+    38
+   ],
+   "screen": "OFF",
+   "def_candidates": [
+    ":230: OVER 3 LOC",
+    "ME2:3_ODD: EDGE BLITZ 1",
+    "DIME 2:3 0DD: DOUBLE BRACKET"
+   ],
+   "offense": "Stanford",
+   "result": null
+  }
+ ]
+}
