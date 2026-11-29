@@ -19,9 +19,9 @@ What he does from each formation, and how each of your coverages did against it 
 | Shotgun - 5WR | 1RB 2TE 2WR | 7% | 13 | 15.2 | 67% | 33% | 4 | – | Cover 4: 1 / 75.0 |
 | Shotgun - Flex Y Off Close | 2RB 1TE 2WR | 5% | 10 | 3.4 | 56% | 11% | 2 | Te Wheel (2), Cross H Divide (1) | Cover 2 Zone: 2 / -1.0, Double/Bracket: 1 / 0.0, Blitz/Pressure: 1 / 13.0 |
 | Shotgun - Trips Y Slot Wk | 1RB 1TE 3WR | 5% | 9 | 13.2 | 78% | 56% | 1 | Triple Slant (1), Crossers (1), Te Attack (1) | Cover 3: 2 / 9.5, Double/Bracket: 1 / 16.0 |
-| Shotgun - Trips TE | 1RB 1TE 3WR | 5% | 9 | 13.3 | 89% | 33% | 3 | Hb Slip Screen (1), Wr Short Post (1), Snag (1), 45 Quick Base (1) | Cover 2 Zone: 2 / 16.0, Cover 3: 3 / 21.0 |
 | Shotgun - Bunch Open Offset | 1RB 1TE 3WR | 4% | 8 | 11.7 | 83% | 33% | 0 | Reload Z Shallow Cross (2), Wr Short Post (1) | Cover 3: 2 / 4.5, Cover 2 Man: 1 / 5.0 |
 | Shotgun - Bunch TE | 1RB 1TE 3WR | 4% | 8 | 18.6 | 75% | 50% | 2 | Mesh (1) | Cover 4: 1 / 33.0, Double/Bracket: 1 / 34.0 |
+| Shotgun - Trips TE | 1RB 1TE 3WR | 4% | 8 | 14.5 | 100% | 38% | 3 | Hb Slip Screen (1), Wr Short Post (1), Snag (1), 45 Quick Base (1) | Cover 2 Zone: 2 / 16.0, Cover 3: 3 / 21.0 |
 | Shotgun - Spread Y-Flex | 1RB 2TE 2WR | 4% | 7 | 23.3 | 86% | 43% | 2 | Drive (1) | Tampa 2: 1 / 34.0 |
 | I Form - Close | 2RB 1TE 2WR | 4% | 7 | 8.9 | 86% | 29% | 2 | Power O (2) | Blitz/Pressure: 1 / 4.0, Cover 4: 1 / 6.0, Cover 2 Man: 1 / 8.0 |
 | Shotgun - Trips Offset | 1RB 0TE 4WR | 3% | 6 | 13.2 | 100% | 50% | 0 | Rpo Alert Zone Bubble (2) | Cover 3: 2 / 9.0 |
@@ -36,6 +36,7 @@ What he does from each formation, and how each of your coverages did against it 
 | I Form - Pro | – | 1% | 1 | 8.0 | 100% | 0% | 0 | – | – |
 | Shotgun - 5WR Flex Trey | – | 1% | 1 | 6.0 | 0% | 0% | 0 | Double Slant (1) | Cover 3: 1 / 6.0 |
 | Pistol - Trips | 1RB 2TE 2WR | 1% | 1 | 1.0 | 0% | 0% | 0 | Snag (1) | Cover 2 Man: 1 / 1.0 |
+| Shotgun - Wing Slot Over | 1RB 2TE 2WR | 1% | 1 | 4.0 | 0% | 0% | 0 | – | – |
 
 183 of 373 snaps had the banner on screen (the rest were hurry-up or you skipped the screen).
 
@@ -181,9 +182,9 @@ Coverage family comes from the panel when shown; otherwise from the three plays 
 | Shotgun - 5WR | 13 | 15.2 | 67% | 33% | 4 | – |
 | Shotgun - Flex Y Off Close | 10 | 3.4 | 56% | 11% | 2 | Te Wheel, Cross H Divide |
 | Shotgun - Trips Y Slot Wk | 9 | 13.2 | 78% | 56% | 1 | Triple Slant, Crossers, Te Attack |
-| Shotgun - Trips TE | 9 | 13.3 | 89% | 33% | 3 | Hb Slip Screen, Wr Short Post, Snag, 45 Quick Base |
 | Shotgun - Bunch Open Offset | 8 | 11.7 | 83% | 33% | 0 | Reload Z Shallow Cross, Wr Short Post |
 | Shotgun - Bunch TE | 8 | 18.6 | 75% | 50% | 2 | Mesh |
+| Shotgun - Trips TE | 8 | 14.5 | 100% | 38% | 3 | Hb Slip Screen, Wr Short Post, Snag, 45 Quick Base |
 | Shotgun - Spread Y-Flex | 7 | 23.3 | 86% | 43% | 2 | Drive |
 | I Form - Close | 7 | 8.9 | 86% | 29% | 2 | Power O |
 | Shotgun - Trips Offset | 6 | 13.2 | 100% | 50% | 0 | Rpo Alert Zone Bubble |
@@ -198,6 +199,7 @@ Coverage family comes from the panel when shown; otherwise from the three plays 
 | I Form - Pro | 1 | 8.0 | 100% | 0% | 0 | – |
 | Shotgun - 5WR Flex Trey | 1 | 6.0 | 0% | 0% | 0 | Double Slant |
 | Pistol - Trips | 1 | 1.0 | 0% | 0% | 0 | Snag |
+| Shotgun - Wing Slot Over | 1 | 4.0 | 0% | 0% | 0 | – |
 
 ## Biggest plays allowed (15+ yards)
 

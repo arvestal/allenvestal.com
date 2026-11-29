@@ -24,7 +24,8 @@ FORMATIONS = [
     'I Form - Close', 'I Form - Pro', 'Goal Line Offense - Normal', 'Field Goal', 'Punt',
     'Singleback - Ace', 'Singleback - Ace Close', 'Singleback - Deuce Close', 'Singleback - Wing Tight',
     'Singleback - Wing Pair', 'Singleback - Doubles', 'Singleback - Trips', 'Singleback - Bunch',
-    'Gun - Ace Slot', 'Pistol - Ace', 'Pistol - Strong',
+    'Gun - Ace Slot', 'Gun - Wing HB Wk Close', 'Gun - Wing Slot Offset', 'Gun - Split Pro Near', 'Gun - Trips Y Slot Str',
+    'Gun - Doubles Y-Flex Offset', 'Gun - Doubles Y Off', 'Gun - Doubles Y Off Wk', 'I Form - Tight', 'Shotgun - Wing Slot Over', 'Pistol - Ace', 'Pistol - Strong',
 ]
 _norm = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
 _FN = {_norm(f): f for f in FORMATIONS}

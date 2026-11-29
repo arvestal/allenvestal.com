@@ -1,23 +1,32 @@
 {
- "Form - Tight": {
-  "Z SLANT": 1
- },
- "Gun - Wing Slot Oliset": {
-  "HB PUNCH": 1
- },
- "I Form - Pro": {
-  "BENCH": 1
- },
- "Shotgun - Doubles": {
+ "Gun - Doubles Y Off": {
   "HB SLIP SCREEN": 1,
   "JET PASS FK ZONE": 1
+ },
+ "Gun - Wing HB Wk Close": {
+  "Y STICK": 1,
+  "SPACING": 1
+ },
+ "Gun - Wing Slot Offset": {
+  "HB PUNCH": 1,
+  "SCISSORS SMASH": 1,
+  "JET PASS FK ZONE": 1
+ },
+ "I Form - Pro": {
+  "BENCH": 1,
+  "SPACING": 1
+ },
+ "I Form - Tight": {
+  "Z SLANT": 1,
+  "FB DIVE": 1
  },
  "Singleback - Deuce Close": {
   "FLOOD TRAIL": 1,
   "Y STICK": 1
  },
  "Singleback - Doubles": {
-  "HB DIVE": 1
+  "HB DIVE": 1,
+  "INSIDE ZONE": 1
  },
  "Singleback - Trips": {
   "SLUGGO SEAM": 1
