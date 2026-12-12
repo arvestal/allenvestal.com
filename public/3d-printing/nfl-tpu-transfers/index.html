@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NFL TPU Transfers — Swap Order</title>
+<meta name="description" content="Color swap order for 32 multi-color TPU NFL logo transfers printed on a Bambu Lab X2D.">
+<style>
+:root { --bg:#0d1117; --bg2:#161b22; --bg3:#1c2330; --border:#30363d; --text:#e6edf3; --text2:#8b949e; --green:#2ea043; --gold:#d29922; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; scroll-padding-top:4.5rem; }
+body { background:var(--bg); color:var(--text); font:15px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; padding:0 max(16px,env(safe-area-inset-left)) 3rem; }
+a { color:var(--green); text-decoration:none; }
+a:hover { text-decoration:underline; }
+.wrap { max-width:1180px; margin:0 auto; }
+.top { padding:2.5rem 0 1.25rem; }
+.top .back { font-size:.9rem; }
+h1 { font-size:clamp(1.6rem,4vw,2.3rem); line-height:1.15; margin:.6rem 0 .5rem; letter-spacing:-.01em; }
+.lede { color:var(--text2); max-width:70ch; }
+.how { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr)); gap:.75rem; margin:1.5rem 0 1rem; }
+.how div { background:var(--bg2); border:1px solid var(--border); border-radius:10px; padding:.9rem 1rem; }
+.how b { display:block; color:var(--gold); font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:.25rem; }
+.how p { color:var(--text2); font-size:.92rem; }
+nav.toc { position:sticky; top:0; z-index:5; background:rgba(13,17,23,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--border);
+  margin:0 calc(-1*max(16px,env(safe-area-inset-left))); padding:.6rem max(16px,env(safe-area-inset-left)); padding-top:calc(.6rem + env(safe-area-inset-top,0px));
+  display:flex; gap:.4rem; overflow-x:auto; scrollbar-width:thin; }
+nav.toc a { flex:none; font-size:.82rem; color:var(--text); background:var(--bg2); border:1px solid var(--border); border-radius:999px; padding:.2rem .7rem; }
+nav.toc a:hover { border-color:var(--green); text-decoration:none; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr)); gap:1rem; margin-top:1.25rem; }
+.card { background:var(--bg2); border:1px solid var(--border); border-radius:12px; padding:1rem; display:flex; flex-direction:column; }
+.card header { display:flex; align-items:baseline; gap:.6rem; }
+.card h2 { font-size:1.2rem; }
+.plate { font-size:.75rem; color:var(--text2); font-variant-numeric:tabular-nums; }
+.art { background:radial-gradient(circle at 50% 40%,#2a3240,#12161d 75%); border-radius:8px; margin:.7rem 0; aspect-ratio:4/3; display:grid; place-items:center; padding:.9rem; }
+.art img { max-width:100%; max-height:100%; object-fit:contain; filter:drop-shadow(0 2px 6px rgba(0,0,0,.5)); }
+.meta { list-style:none; display:flex; flex-wrap:wrap; gap:.35rem; margin-bottom:.8rem; }
+.meta li { font-size:.8rem; color:var(--text2); border:1px solid var(--border); border-radius:6px; padding:.05rem .5rem; font-variant-numeric:tabular-nums; }
+.steps { list-style:none; display:flex; flex-direction:column; gap:.3rem; }
+.step { display:grid; grid-template-columns:4.6rem 1.6rem 1fr; align-items:center; gap:.55rem; padding:.4rem .5rem; border-radius:8px; background:var(--bg3); cursor:pointer; user-select:none; transition:opacity .15s; }
+.step:hover { outline:1px solid var(--border); }
+.num { font-size:.75rem; font-weight:700; color:var(--gold); text-transform:uppercase; letter-spacing:.04em; }
+.step:first-child .num { color:var(--green); }
+.sw { width:1.6rem; height:1.6rem; border-radius:50%; box-shadow:inset 0 0 0 1px rgba(255,255,255,.18); }
+.sw.lt { box-shadow:inset 0 0 0 1px rgba(0,0,0,.35); }
+.what { display:flex; flex-direction:column; line-height:1.25; }
+.what small { color:var(--text2); font-size:.76rem; }
+.step.done { opacity:.38; }
+.step.done b { text-decoration:line-through; }
+.reset { align-self:flex-start; margin-top:.7rem; background:none; border:0; color:var(--text2); font:inherit; font-size:.8rem; cursor:pointer; padding:0; }
+.reset:hover { color:var(--text); text-decoration:underline; }
+footer { color:var(--text2); font-size:.82rem; margin-top:2rem; }
+@media (max-width:400px) { .grid { grid-template-columns:1fr; } .step { grid-template-columns:4rem 1.5rem 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="back" href="/">← allenvestal.com</a>
+    <h1>NFL TPU T-shirt transfers: color swap order</h1>
+    <p class="lede">All 32 logos at 7&Prime; on the long side, printed in TPU 95A HF on a Bambu Lab X2D with a single spool.
+      The printer stops at every color change, so each list below is the order to load the colors. Tap a step to check it off as you go.</p>
+    <div class="how">
+      <div><b>Base layer</b><p>Layer 1 is a solid 0.2&nbsp;mm sheet in the logo&rsquo;s outline color, which holds the color pieces together when you peel it. Total thickness is 0.6&nbsp;mm.</p></div>
+      <div><b>At each pause</b><p>The head lifts and parks at the back. Unload, feed the next color, then press Resume.</p></div>
+      <div><b>After Resume</b><p>The printer reheats and draws a purge line along the front edge to clear the old color, then goes back to the logo.</p></div>
+      <div><b>Sending</b><p>Use the &ldquo;X2D 0.4 nozzle - TPU Pause&rdquo; printer profile, and map every color to the external spool on the main nozzle.</p></div>
+    </div>
+  </div>
+  <nav class="toc" aria-label="Teams"><a href="#patriots">Patriots</a><a href="#jets">Jets</a><a href="#bills">Bills</a><a href="#dolphins">Dolphins</a><a href="#browns">Browns</a><a href="#steelers">Steelers</a><a href="#ravens">Ravens</a><a href="#bengals">Bengals</a><a href="#jaguars">Jaguars</a><a href="#colts">Colts</a><a href="#texans">Texans</a><a href="#titans">Titans</a><a href="#chiefs">Chiefs</a><a href="#broncos">Broncos</a><a href="#chargers">Chargers</a><a href="#raiders">Raiders</a><a href="#giants">Giants</a><a href="#cowboys">Cowboys</a><a href="#eagles">Eagles</a><a href="#commanders">Commanders</a><a href="#packers">Packers</a><a href="#lions">Lions</a><a href="#vikings">Vikings</a><a href="#bears">Bears</a><a href="#saints">Saints</a><a href="#panthers">Panthers</a><a href="#buccaneers">Buccaneers</a><a href="#falcons">Falcons</a><a href="#seahawks">Seahawks</a><a href="#49ers">49ers</a><a href="#rams">Rams</a><a href="#cardinals">Cardinals</a></nav>
+  <main class="grid">
+  <article class="card" id="patriots">
+    <header><span class="plate">Plate 1</span><h2>Patriots</h2></header>
+    <div class="art"><img src="logos/patriots.webp" alt="Patriots logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 6.3 in</li><li>29m 38s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="patriots-0"><span class="num">Start</span><span class="sw" style="background:#0C2340"></span><span class="what"><b>Navy</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 7</small></span></li><li class="step" data-step="patriots-1"><span class="num">Pause 1</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 2 · filament 3</small></span></li><li class="step" data-step="patriots-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#9B9EA0"></span><span class="what"><b>Ash gray</b><small>Layer 2 · filament 22</small></span></li><li class="step" data-step="patriots-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="patriots-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#9B9EA0"></span><span class="what"><b>Ash gray</b><small>Layer 3 · filament 22</small></span></li><li class="step" data-step="patriots-5"><span class="num">Pause 5</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li><li class="step" data-step="patriots-6"><span class="num">Pause 6</span><span class="sw" style="background:#0C2340"></span><span class="what"><b>Navy</b><small>Layer 3 · filament 7</small></span></li></ol>
+    <button class="reset" type="button" data-reset="patriots">Clear checkmarks</button>
+  </article>
+  <article class="card" id="jets">
+    <header><span class="plate">Plate 2</span><h2>Jets</h2></header>
+    <div class="art"><img src="logos/jets.webp" alt="Jets logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>5.2 × 7.0 in</li><li>14m 20s</li><li>No pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="jets-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer and the rest of the logo · filament 1</small></span></li></ol>
+    <button class="reset" type="button" data-reset="jets">Clear checkmarks</button>
+  </article>
+  <article class="card" id="bills">
+    <header><span class="plate">Plate 3</span><h2>Bills</h2></header>
+    <div class="art"><img src="logos/bills.webp" alt="Bills logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>4.6 × 7.0 in</li><li>30m 13s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="bills-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="bills-1"><span class="num">Pause 1</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 2 · filament 3</small></span></li><li class="step" data-step="bills-2"><span class="num">Pause 2</span><span class="sw" style="background:#0A2989"></span><span class="what"><b>Blue</b><small>Layer 2 · filament 6</small></span></li><li class="step" data-step="bills-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="bills-4"><span class="num">Pause 4</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li></ol>
+    <button class="reset" type="button" data-reset="bills">Clear checkmarks</button>
+  </article>
+  <article class="card" id="dolphins">
+    <header><span class="plate">Plate 4</span><h2>Dolphins</h2></header>
+    <div class="art"><img src="logos/dolphins.webp" alt="Dolphins logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>5.6 × 7.0 in</li><li>28m 3s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="dolphins-0"><span class="num">Start</span><span class="sw" style="background:#00B1B7"></span><span class="what"><b>Turquoise</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 11</small></span></li><li class="step" data-step="dolphins-1"><span class="num">Pause 1</span><span class="sw" style="background:#0078BF"></span><span class="what"><b>Marine blue</b><small>Layer 2 · filament 8</small></span></li><li class="step" data-step="dolphins-2"><span class="num">Pause 2</span><span class="sw" style="background:#FF6A13"></span><span class="what"><b>Orange</b><small>Layer 2 · filament 14</small></span></li><li class="step" data-step="dolphins-3"><span class="num">Pause 3</span><span class="sw" style="background:#00B1B7"></span><span class="what"><b>Turquoise</b><small>Layer 3 · filament 11</small></span></li><li class="step" data-step="dolphins-4"><span class="num">Pause 4</span><span class="sw" style="background:#0078BF"></span><span class="what"><b>Marine blue</b><small>Layer 3 · filament 8</small></span></li></ol>
+    <button class="reset" type="button" data-reset="dolphins">Clear checkmarks</button>
+  </article>
+  <article class="card" id="browns">
+    <header><span class="plate">Plate 5</span><h2>Browns</h2></header>
+    <div class="art"><img src="logos/browns.webp" alt="Browns logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 5.4 in</li><li>48m 26s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="browns-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="browns-1"><span class="num">Pause 1</span><span class="sw" style="background:#6F5034"></span><span class="what"><b>Dark brown</b><small>Layer 2 · filament 20</small></span></li><li class="step" data-step="browns-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#FF9016"></span><span class="what"><b>Pumpkin orange</b><small>Layer 2 · filament 15</small></span></li><li class="step" data-step="browns-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="browns-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#FF9016"></span><span class="what"><b>Pumpkin orange</b><small>Layer 3 · filament 15</small></span></li><li class="step" data-step="browns-5"><span class="num">Pause 5</span><span class="sw" style="background:#6F5034"></span><span class="what"><b>Dark brown</b><small>Layer 3 · filament 20</small></span></li><li class="step" data-step="browns-6"><span class="num">Pause 6</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="browns">Clear checkmarks</button>
+  </article>
+  <article class="card" id="steelers">
+    <header><span class="plate">Plate 6</span><h2>Steelers</h2></header>
+    <div class="art"><img src="logos/steelers.webp" alt="Steelers logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 5.7 in</li><li>28m 25s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="steelers-0"><span class="num">Start</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 3</small></span></li><li class="step" data-step="steelers-1"><span class="num">Pause 1</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 2 · filament 2</small></span></li><li class="step" data-step="steelers-2"><span class="num">Pause 2</span><span class="sw" style="background:#0A2989"></span><span class="what"><b>Blue</b><small>Layer 2 · filament 6</small></span></li><li class="step" data-step="steelers-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#F4EE2A"></span><span class="what"><b>Yellow</b><small>Layer 2 · filament 16</small></span></li><li class="step" data-step="steelers-4"><span class="num">Pause 4</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li><li class="step" data-step="steelers-5"><span class="num">Pause 5</span><span class="sw" style="background:#0A2989"></span><span class="what"><b>Blue</b><small>Layer 3 · filament 6</small></span></li><li class="step" data-step="steelers-6"><span class="num">Pause 6</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="steelers">Clear checkmarks</button>
+  </article>
+  <article class="card" id="ravens">
+    <header><span class="plate">Plate 7</span><h2>Ravens</h2></header>
+    <div class="art"><img src="logos/ravens.webp" alt="Ravens logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 3.3 in</li><li>33m 20s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="ravens-0"><span class="num">Start</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 18</small></span></li><li class="step" data-step="ravens-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="ravens-2"><span class="num">Pause 2</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 2 · filament 3</small></span></li><li class="step" data-step="ravens-3"><span class="num">Pause 3</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 2 · filament 2</small></span></li><li class="step" data-step="ravens-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Layer 3 · filament 18</small></span></li><li class="step" data-step="ravens-5"><span class="num">Pause 5</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="ravens-6"><span class="num">Pause 6</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li></ol>
+    <button class="reset" type="button" data-reset="ravens">Clear checkmarks</button>
+  </article>
+  <article class="card" id="bengals">
+    <header><span class="plate">Plate 8</span><h2>Bengals</h2></header>
+    <div class="art"><img src="logos/bengals.webp" alt="Bengals logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 4.9 in</li><li>42m 27s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="bengals-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="bengals-1"><span class="num">Pause 1</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 2 · filament 2</small></span></li><li class="step" data-step="bengals-2"><span class="num">Pause 2</span><span class="sw" style="background:#FF6A13"></span><span class="what"><b>Orange</b><small>Layer 2 · filament 14</small></span></li><li class="step" data-step="bengals-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="bengals-4"><span class="num">Pause 4</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="bengals">Clear checkmarks</button>
+  </article>
+  <article class="card" id="jaguars">
+    <header><span class="plate">Plate 9</span><h2>Jaguars</h2></header>
+    <div class="art"><img src="logos/jaguars.webp" alt="Jaguars logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 5.2 in</li><li>53m 43s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="jaguars-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="jaguars-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Layer 2 · filament 18</small></span></li><li class="step" data-step="jaguars-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="jaguars-3"><span class="num">Pause 3</span><span class="sw" style="background:#00B1B7"></span><span class="what"><b>Turquoise</b><small>Layer 2 · filament 11</small></span></li><li class="step" data-step="jaguars-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="jaguars-5"><span class="num">Pause 5</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Layer 3 · filament 18</small></span></li><li class="step" data-step="jaguars-6"><span class="num">Pause 6</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="jaguars">Clear checkmarks</button>
+  </article>
+  <article class="card" id="colts">
+    <header><span class="plate">Plate 10</span><h2>Colts</h2></header>
+    <div class="art"><img src="logos/colts.webp" alt="Colts logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>6.6 × 7.0 in</li><li>26m 12s</li><li>2 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="colts-0"><span class="num">Start</span><span class="sw" style="background:#0A2989"></span><span class="what"><b>Blue</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 6</small></span></li><li class="step" data-step="colts-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="colts-2"><span class="num">Pause 2</span><span class="sw" style="background:#0A2989"></span><span class="what"><b>Blue</b><small>Layer 3 · filament 6</small></span></li></ol>
+    <button class="reset" type="button" data-reset="colts">Clear checkmarks</button>
+  </article>
+  <article class="card" id="texans">
+    <header><span class="plate">Plate 11</span><h2>Texans</h2></header>
+    <div class="art"><img src="logos/texans.webp" alt="Texans logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 6.4 in</li><li>34m 29s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="texans-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="texans-1"><span class="num">Pause 1</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 2 · filament 3</small></span></li><li class="step" data-step="texans-2"><span class="num">Pause 2</span><span class="sw" style="background:#0C2340"></span><span class="what"><b>Navy</b><small>Layer 2 · filament 7</small></span></li><li class="step" data-step="texans-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="texans-4"><span class="num">Pause 4</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li></ol>
+    <button class="reset" type="button" data-reset="texans">Clear checkmarks</button>
+  </article>
+  <article class="card" id="titans">
+    <header><span class="plate">Plate 12</span><h2>Titans</h2></header>
+    <div class="art"><img src="logos/titans.webp" alt="Titans logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 7.0 in</li><li>46m 37s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="titans-0"><span class="num">Start</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 3</small></span></li><li class="step" data-step="titans-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#56B7E6"></span><span class="what"><b>Sky blue</b><small>Layer 2 · filament 10</small></span></li><li class="step" data-step="titans-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="titans-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#56B7E6"></span><span class="what"><b>Sky blue</b><small>Layer 3 · filament 10</small></span></li><li class="step" data-step="titans-4"><span class="num">Pause 4</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li></ol>
+    <button class="reset" type="button" data-reset="titans">Clear checkmarks</button>
+  </article>
+  <article class="card" id="chiefs">
+    <header><span class="plate">Plate 13</span><h2>Chiefs</h2></header>
+    <div class="art"><img src="logos/chiefs.webp" alt="Chiefs logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 4.5 in</li><li>35m 5s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="chiefs-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="chiefs-1"><span class="num">Pause 1</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 2 · filament 3</small></span></li><li class="step" data-step="chiefs-2"><span class="num">Pause 2</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 2 · filament 2</small></span></li><li class="step" data-step="chiefs-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="chiefs-4"><span class="num">Pause 4</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li></ol>
+    <button class="reset" type="button" data-reset="chiefs">Clear checkmarks</button>
+  </article>
+  <article class="card" id="broncos">
+    <header><span class="plate">Plate 14</span><h2>Broncos</h2></header>
+    <div class="art"><img src="logos/broncos.webp" alt="Broncos logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 3.6 in</li><li>21m 8s</li><li>2 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="broncos-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="broncos-1"><span class="num">Pause 1</span><span class="sw" style="background:#FF6A13"></span><span class="what"><b>Orange</b><small>Layer 2 · filament 14</small></span></li><li class="step" data-step="broncos-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li></ol>
+    <button class="reset" type="button" data-reset="broncos">Clear checkmarks</button>
+  </article>
+  <article class="card" id="chargers">
+    <header><span class="plate">Plate 15</span><h2>Chargers</h2></header>
+    <div class="art"><img src="logos/chargers.webp" alt="Chargers logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 3.1 in</li><li>24m 12s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="chargers-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="chargers-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FEC600"></span><span class="what"><b>Sunflower yellow</b><small>Layer 2 · filament 17</small></span></li><li class="step" data-step="chargers-2"><span class="num">Pause 2</span><span class="sw" style="background:#0086D6"></span><span class="what"><b>Cyan</b><small>Layer 2 · filament 9</small></span></li><li class="step" data-step="chargers-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="chargers-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#FEC600"></span><span class="what"><b>Sunflower yellow</b><small>Layer 3 · filament 17</small></span></li></ol>
+    <button class="reset" type="button" data-reset="chargers">Clear checkmarks</button>
+  </article>
+  <article class="card" id="raiders">
+    <header><span class="plate">Plate 16</span><h2>Raiders</h2></header>
+    <div class="art"><img src="logos/raiders.webp" alt="Raiders logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 6.9 in</li><li>41m 15s</li><li>5 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="raiders-0"><span class="num">Start</span><span class="sw lt" style="background:#A6A9AA"></span><span class="what"><b>Silver</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 23</small></span></li><li class="step" data-step="raiders-1"><span class="num">Pause 1</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 2 · filament 2</small></span></li><li class="step" data-step="raiders-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#A6A9AA"></span><span class="what"><b>Silver</b><small>Layer 2 · filament 23</small></span></li><li class="step" data-step="raiders-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="raiders-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#A6A9AA"></span><span class="what"><b>Silver</b><small>Layer 3 · filament 23</small></span></li><li class="step" data-step="raiders-5"><span class="num">Pause 5</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="raiders">Clear checkmarks</button>
+  </article>
+  <article class="card" id="giants">
+    <header><span class="plate">Plate 17</span><h2>Giants</h2></header>
+    <div class="art"><img src="logos/giants.webp" alt="Giants logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 5.4 in</li><li>36m 17s</li><li>2 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="giants-0"><span class="num">Start</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 3</small></span></li><li class="step" data-step="giants-1"><span class="num">Pause 1</span><span class="sw" style="background:#0A2989"></span><span class="what"><b>Blue</b><small>Layer 2 · filament 6</small></span></li><li class="step" data-step="giants-2"><span class="num">Pause 2</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li></ol>
+    <button class="reset" type="button" data-reset="giants">Clear checkmarks</button>
+  </article>
+  <article class="card" id="cowboys">
+    <header><span class="plate">Plate 18</span><h2>Cowboys</h2></header>
+    <div class="art"><img src="logos/cowboys.webp" alt="Cowboys logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 6.6 in</li><li>25m 47s</li><li>2 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="cowboys-0"><span class="num">Start</span><span class="sw" style="background:#0C2340"></span><span class="what"><b>Navy</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 7</small></span></li><li class="step" data-step="cowboys-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="cowboys-2"><span class="num">Pause 2</span><span class="sw" style="background:#0C2340"></span><span class="what"><b>Navy</b><small>Layer 3 · filament 7</small></span></li></ol>
+    <button class="reset" type="button" data-reset="cowboys">Clear checkmarks</button>
+  </article>
+  <article class="card" id="eagles">
+    <header><span class="plate">Plate 19</span><h2>Eagles</h2></header>
+    <div class="art"><img src="logos/eagles.webp" alt="Eagles logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 4.8 in</li><li>38m 26s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="eagles-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="eagles-1"><span class="num">Pause 1</span><span class="sw" style="background:#3F8E43"></span><span class="what"><b>Midnight green</b><small>Layer 2 · filament 12</small></span></li><li class="step" data-step="eagles-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#9B9EA0"></span><span class="what"><b>Ash gray</b><small>Layer 2 · filament 22</small></span></li><li class="step" data-step="eagles-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="eagles-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#9B9EA0"></span><span class="what"><b>Ash gray</b><small>Layer 3 · filament 22</small></span></li><li class="step" data-step="eagles-5"><span class="num">Pause 5</span><span class="sw" style="background:#3F8E43"></span><span class="what"><b>Midnight green</b><small>Layer 3 · filament 12</small></span></li><li class="step" data-step="eagles-6"><span class="num">Pause 6</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="eagles">Clear checkmarks</button>
+  </article>
+  <article class="card" id="commanders">
+    <header><span class="plate">Plate 20</span><h2>Commanders</h2></header>
+    <div class="art"><img src="logos/commanders.webp" alt="Commanders logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 3.8 in</li><li>27m 56s</li><li>2 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="commanders-0"><span class="num">Start</span><span class="sw lt" style="background:#FEC600"></span><span class="what"><b>Sunflower yellow</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 17</small></span></li><li class="step" data-step="commanders-1"><span class="num">Pause 1</span><span class="sw" style="background:#9D2235"></span><span class="what"><b>Maroon</b><small>Layer 2 · filament 5</small></span></li><li class="step" data-step="commanders-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#FEC600"></span><span class="what"><b>Sunflower yellow</b><small>Layer 3 · filament 17</small></span></li></ol>
+    <button class="reset" type="button" data-reset="commanders">Clear checkmarks</button>
+  </article>
+  <article class="card" id="packers">
+    <header><span class="plate">Plate 21</span><h2>Packers</h2></header>
+    <div class="art"><img src="logos/packers.webp" alt="Packers logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 4.5 in</li><li>31m 7s</li><li>2 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="packers-0"><span class="num">Start</span><span class="sw" style="background:#00AE42"></span><span class="what"><b>Green</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 13</small></span></li><li class="step" data-step="packers-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="packers-2"><span class="num">Pause 2</span><span class="sw" style="background:#00AE42"></span><span class="what"><b>Green</b><small>Layer 3 · filament 13</small></span></li></ol>
+    <button class="reset" type="button" data-reset="packers">Clear checkmarks</button>
+  </article>
+  <article class="card" id="lions">
+    <header><span class="plate">Plate 22</span><h2>Lions</h2></header>
+    <div class="art"><img src="logos/lions.webp" alt="Lions logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 5.3 in</li><li>33m 1s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="lions-0"><span class="num">Start</span><span class="sw lt" style="background:#A6A9AA"></span><span class="what"><b>Silver</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 23</small></span></li><li class="step" data-step="lions-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="lions-2"><span class="num">Pause 2</span><span class="sw" style="background:#0086D6"></span><span class="what"><b>Cyan</b><small>Layer 2 · filament 9</small></span></li><li class="step" data-step="lions-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="lions-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#A6A9AA"></span><span class="what"><b>Silver</b><small>Layer 3 · filament 23</small></span></li></ol>
+    <button class="reset" type="button" data-reset="lions">Clear checkmarks</button>
+  </article>
+  <article class="card" id="vikings">
+    <header><span class="plate">Plate 23</span><h2>Vikings</h2></header>
+    <div class="art"><img src="logos/vikings.webp" alt="Vikings logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>5.6 × 7.0 in</li><li>43m 31s</li><li>8 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="vikings-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="vikings-1"><span class="num">Pause 1</span><span class="sw" style="background:#5E43B7"></span><span class="what"><b>Purple</b><small>Layer 2 · filament 21</small></span></li><li class="step" data-step="vikings-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#E8D4B8"></span><span class="what"><b>Tan</b><small>Layer 2 · filament 19</small></span></li><li class="step" data-step="vikings-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="vikings-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#FEC600"></span><span class="what"><b>Sunflower yellow</b><small>Layer 2 · filament 17</small></span></li><li class="step" data-step="vikings-5"><span class="num">Pause 5</span><span class="sw lt" style="background:#E8D4B8"></span><span class="what"><b>Tan</b><small>Layer 3 · filament 19</small></span></li><li class="step" data-step="vikings-6"><span class="num">Pause 6</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="vikings-7"><span class="num">Pause 7</span><span class="sw" style="background:#5E43B7"></span><span class="what"><b>Purple</b><small>Layer 3 · filament 21</small></span></li><li class="step" data-step="vikings-8"><span class="num">Pause 8</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="vikings">Clear checkmarks</button>
+  </article>
+  <article class="card" id="bears">
+    <header><span class="plate">Plate 24</span><h2>Bears</h2></header>
+    <div class="art"><img src="logos/bears.webp" alt="Bears logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 4.6 in</li><li>23m 35s</li><li>2 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="bears-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="bears-1"><span class="num">Pause 1</span><span class="sw" style="background:#FF6A13"></span><span class="what"><b>Orange</b><small>Layer 2 · filament 14</small></span></li><li class="step" data-step="bears-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li></ol>
+    <button class="reset" type="button" data-reset="bears">Clear checkmarks</button>
+  </article>
+  <article class="card" id="saints">
+    <header><span class="plate">Plate 25</span><h2>Saints</h2></header>
+    <div class="art"><img src="logos/saints.webp" alt="Saints logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>6.1 × 7.0 in</li><li>31m 50s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="saints-0"><span class="num">Start</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 18</small></span></li><li class="step" data-step="saints-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="saints-2"><span class="num">Pause 2</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 2 · filament 2</small></span></li><li class="step" data-step="saints-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Layer 3 · filament 18</small></span></li><li class="step" data-step="saints-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li></ol>
+    <button class="reset" type="button" data-reset="saints">Clear checkmarks</button>
+  </article>
+  <article class="card" id="panthers">
+    <header><span class="plate">Plate 26</span><h2>Panthers</h2></header>
+    <div class="art"><img src="logos/panthers.webp" alt="Panthers logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 3.8 in</li><li>30m 9s</li><li>4 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="panthers-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="panthers-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#A6A9AA"></span><span class="what"><b>Silver</b><small>Layer 2 · filament 23</small></span></li><li class="step" data-step="panthers-2"><span class="num">Pause 2</span><span class="sw" style="background:#0086D6"></span><span class="what"><b>Cyan</b><small>Layer 2 · filament 9</small></span></li><li class="step" data-step="panthers-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#A6A9AA"></span><span class="what"><b>Silver</b><small>Layer 3 · filament 23</small></span></li><li class="step" data-step="panthers-4"><span class="num">Pause 4</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="panthers">Clear checkmarks</button>
+  </article>
+  <article class="card" id="buccaneers">
+    <header><span class="plate">Plate 27</span><h2>Buccaneers</h2></header>
+    <div class="art"><img src="logos/buccaneers.webp" alt="Buccaneers logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 5.4 in</li><li>45m 56s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="buccaneers-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="buccaneers-1"><span class="num">Pause 1</span><span class="sw" style="background:#545454"></span><span class="what"><b>Dark gray</b><small>Layer 2 · filament 24</small></span></li><li class="step" data-step="buccaneers-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="buccaneers-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FF9016"></span><span class="what"><b>Pumpkin orange</b><small>Layer 2 · filament 15</small></span></li><li class="step" data-step="buccaneers-4"><span class="num">Pause 4</span><span class="sw" style="background:#545454"></span><span class="what"><b>Dark gray</b><small>Layer 3 · filament 24</small></span></li><li class="step" data-step="buccaneers-5"><span class="num">Pause 5</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="buccaneers-6"><span class="num">Pause 6</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="buccaneers">Clear checkmarks</button>
+  </article>
+  <article class="card" id="falcons">
+    <header><span class="plate">Plate 28</span><h2>Falcons</h2></header>
+    <div class="art"><img src="logos/falcons.webp" alt="Falcons logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 6.6 in</li><li>43m 5s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="falcons-0"><span class="num">Start</span><span class="sw lt" style="background:#9B9EA0"></span><span class="what"><b>Ash gray</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 22</small></span></li><li class="step" data-step="falcons-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="falcons-2"><span class="num">Pause 2</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 2 · filament 3</small></span></li><li class="step" data-step="falcons-3"><span class="num">Pause 3</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 2 · filament 2</small></span></li><li class="step" data-step="falcons-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#9B9EA0"></span><span class="what"><b>Ash gray</b><small>Layer 3 · filament 22</small></span></li><li class="step" data-step="falcons-5"><span class="num">Pause 5</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="falcons-6"><span class="num">Pause 6</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 3 · filament 3</small></span></li></ol>
+    <button class="reset" type="button" data-reset="falcons">Clear checkmarks</button>
+  </article>
+  <article class="card" id="seahawks">
+    <header><span class="plate">Plate 29</span><h2>Seahawks</h2></header>
+    <div class="art"><img src="logos/seahawks.webp" alt="Seahawks logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 3.1 in</li><li>33m 3s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="seahawks-0"><span class="num">Start</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 1</small></span></li><li class="step" data-step="seahawks-1"><span class="num">Pause 1</span><span class="sw" style="background:#00AE42"></span><span class="what"><b>Green</b><small>Layer 2 · filament 13</small></span></li><li class="step" data-step="seahawks-2"><span class="num">Pause 2</span><span class="sw" style="background:#0C2340"></span><span class="what"><b>Navy</b><small>Layer 2 · filament 7</small></span></li><li class="step" data-step="seahawks-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#9B9EA0"></span><span class="what"><b>Ash gray</b><small>Layer 2 · filament 22</small></span></li><li class="step" data-step="seahawks-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="seahawks-5"><span class="num">Pause 5</span><span class="sw" style="background:#00AE42"></span><span class="what"><b>Green</b><small>Layer 3 · filament 13</small></span></li><li class="step" data-step="seahawks-6"><span class="num">Pause 6</span><span class="sw" style="background:#0C2340"></span><span class="what"><b>Navy</b><small>Layer 3 · filament 7</small></span></li></ol>
+    <button class="reset" type="button" data-reset="seahawks">Clear checkmarks</button>
+  </article>
+  <article class="card" id="49ers">
+    <header><span class="plate">Plate 30</span><h2>49ers</h2></header>
+    <div class="art"><img src="logos/49ers.webp" alt="49ers logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 4.1 in</li><li>41m 21s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="49ers-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="49ers-1"><span class="num">Pause 1</span><span class="sw" style="background:#DE4343"></span><span class="what"><b>Scarlet</b><small>Layer 2 · filament 4</small></span></li><li class="step" data-step="49ers-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Layer 2 · filament 18</small></span></li><li class="step" data-step="49ers-3"><span class="num">Pause 3</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="49ers-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#E4BD68"></span><span class="what"><b>Gold</b><small>Layer 3 · filament 18</small></span></li><li class="step" data-step="49ers-5"><span class="num">Pause 5</span><span class="sw" style="background:#DE4343"></span><span class="what"><b>Scarlet</b><small>Layer 3 · filament 4</small></span></li><li class="step" data-step="49ers-6"><span class="num">Pause 6</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="49ers">Clear checkmarks</button>
+  </article>
+  <article class="card" id="rams">
+    <header><span class="plate">Plate 31</span><h2>Rams</h2></header>
+    <div class="art"><img src="logos/rams.webp" alt="Rams logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 5.0 in</li><li>21m 20s</li><li>No pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="rams-0"><span class="num">Start</span><span class="sw" style="background:#0A2989"></span><span class="what"><b>Blue</b><small>Load before you press print. Prints the whole base layer and the rest of the logo · filament 6</small></span></li></ol>
+    <button class="reset" type="button" data-reset="rams">Clear checkmarks</button>
+  </article>
+  <article class="card" id="cardinals">
+    <header><span class="plate">Plate 32</span><h2>Cardinals</h2></header>
+    <div class="art"><img src="logos/cardinals.webp" alt="Cardinals logo, as sliced" loading="lazy"></div>
+    <ul class="meta"><li>7.0 × 6.3 in</li><li>38m 33s</li><li>6 pauses</li></ul>
+    <ol class="steps"><li class="step" data-step="cardinals-0"><span class="num">Start</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Load before you press print. Prints the whole base layer, then the start of layer 2 · filament 2</small></span></li><li class="step" data-step="cardinals-1"><span class="num">Pause 1</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 2 · filament 1</small></span></li><li class="step" data-step="cardinals-2"><span class="num">Pause 2</span><span class="sw lt" style="background:#F4EE2A"></span><span class="what"><b>Yellow</b><small>Layer 2 · filament 16</small></span></li><li class="step" data-step="cardinals-3"><span class="num">Pause 3</span><span class="sw" style="background:#C12E1F"></span><span class="what"><b>Red</b><small>Layer 2 · filament 3</small></span></li><li class="step" data-step="cardinals-4"><span class="num">Pause 4</span><span class="sw lt" style="background:#FFFFFF"></span><span class="what"><b>White</b><small>Layer 3 · filament 1</small></span></li><li class="step" data-step="cardinals-5"><span class="num">Pause 5</span><span class="sw lt" style="background:#F4EE2A"></span><span class="what"><b>Yellow</b><small>Layer 3 · filament 16</small></span></li><li class="step" data-step="cardinals-6"><span class="num">Pause 6</span><span class="sw" style="background:#000000"></span><span class="what"><b>Black</b><small>Layer 3 · filament 2</small></span></li></ol>
+    <button class="reset" type="button" data-reset="cardinals">Clear checkmarks</button>
+  </article>
+  </main>
+  <footer>Colors, order and times come from the sliced G-code for each plate. Logos are drawn from the actual toolpaths.</footer>
+</div>
+<script>
+(function () {
+  var KEY = 'nfl-tpu-done';
+  var done = {};
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+  document.querySelectorAll('.step').forEach(function (el) {
+    if (done[el.dataset.step]) el.classList.add('done');
+    el.addEventListener('click', function () {
+      el.classList.toggle('done');
+      if (el.classList.contains('done')) done[el.dataset.step] = 1; else delete done[el.dataset.step];
+      save();
+    });
+  });
+  document.querySelectorAll('[data-reset]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      btn.closest('.card').querySelectorAll('.step').forEach(function (el) { el.classList.remove('done'); delete done[el.dataset.step]; });
+      save();
+    });
+  });
+})();
+</script>
+</body>
+</html>
